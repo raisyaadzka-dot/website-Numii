@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUMI - Dunia Numerasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🌈 NUMI<span>!</span></div>
+    <a href="#mode-selection" class="nav-btn" id="open-mode">
+        Ayo Belajar! ✨
+    </a>
+</header>
+
+<main>
+
+<!-- BERANDA -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <div class="label">⭐ DUNIA BELAJAR ANAK HEBAT</div>
+
+        <h1>
+            Matematika Itu
+            <span>Menyenangkan!</span>
+        </h1>
+
+        <p>
+            Halo, teman kecil! Yuk, jelajahi dunia angka,
+            pecahkan teka-teki, dan jadilah jago matematika
+            bersama NUMI!
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#materi" class="main-btn" id="start-free">
+                Mulai Petualangan 🚀
+            </a>
+
+            <a href="#playground" class="game-btn" id="open-playground">
+                Permainan 🎮
+            </a>
+        </div>
+
+        <div class="hero-note">
+            🎨 Belajar • Bermain • Bertumbuh
+        </div>
+    </div>
+
+    <div class="hero-art">
+        <div class="sun">☀️</div>
+        <div class="cloud">☁️</div>
+
+        <div class="character">
+            <div class="character-face">◕ᴗ◕</div>
+            <div class="character-body">🧮</div>
+            <h3>Hai, Aku NUMI!</h3>
+            <p>Siap belajar hari ini?</p>
+        </div>
+
+        <div class="bubble bubble-one">＋</div>
+        <div class="bubble bubble-two">×</div>
+        <div class="bubble bubble-three">⭐</div>
+    </div>
+
+</section>
+
+
+<!-- PILIH MODE -->
+<section class="mode-section" id="mode-selection" hidden>
+
+    <div class="heading">
+        <span>🚀 PILIH PETUALANGANMU!</span>
+        <h2>Mau Belajar di Level Mana?</h2>
+        <p>
+            Pilih tingkat kesulitan sesuai kemampuanmu.
+            Kamu bisa menggantinya kapan saja!
+        </p>
+    </div>
+
+    <div class="mode-grid">
+
+        <button class="mode-card easy" data-mode="easy">
+            <div class="mode-icon">🌱</div>
+            <h3>Easy</h3>
+            <p>Mulai dari soal-soal dasar dan sederhana.</p>
+            <strong>Pilih Easy →</strong>
+        </button>
+
+        <button class="mode-card medium" data-mode="medium">
+            <div class="mode-icon">🚀</div>
+            <h3>Medium</h3>
+            <p>Hadapi soal yang lebih bervariasi dan menantang.</p>
+            <strong>Pilih Medium →</strong>
+        </button>
+
+        <button class="mode-card hard" data-mode="hard">
+            <div class="mode-icon">🏆</div>
+            <h3>Hard</h3>
+            <p>Uji kemampuanmu dengan tantangan lebih tinggi.</p>
+            <strong>Pilih Hard →</strong>
+        </button>
+
+    </div>
+
+    <button class="back-home-button" id="back-from-mode">
+        ← Kembali ke Beranda
+    </button>
+
+</section>
+
+
+<!-- MATERI BELAJAR -->
+<section class="learning" id="materi">
+
+    <div class="heading">
+        <span>📚 YUK, MULAI BELAJAR!</span>
+        <h2>Petualangan Angka</h2>
+        <p>Pilih pelajaran yang ingin kamu jelajahi.</p>
+
+        <div class="active-mode-info" id="active-mode-info">
+            Mode: Free
+        </div>
+    </div>
+
+    <div class="cards">
+
+        <article class="card yellow">
+            <div class="icon">➕</div>
+            <h3>Penjumlahan</h3>
+            <p>Yuk, gabungkan angka dan temukan hasilnya!</p>
+            <a href="#latihan" data-topic="addition">
+                Ayo belajar →
+            </a>
+        </article>
+
+        <article class="card pink">
+            <div class="icon">➖</div>
+            <h3>Pengurangan</h3>
+            <p>Belajar menghitung angka dengan seru!</p>
+            <a href="#latihan" data-topic="subtraction">
+                Ayo belajar →
+            </a>
+        </article>
+
+        <article class="card blue">
+            <div class="icon">✖️</div>
+            <h3>Perkalian</h3>
+            <p>Kenali perkalian melalui contoh sederhana!</p>
+            <a href="#latihan" data-topic="multiplication">
+                Ayo belajar →
+            </a>
+        </article>
+
+        <article class="card green">
+            <div class="icon">➗</div>
+            <h3>Pembagian</h3>
+            <p>Belajar membagi sesuatu dengan adil!</p>
+            <a href="#latihan" data-topic="division">
+                Ayo belajar →
+            </a>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- TANTANGAN CAMPURAN -->
+<section class="play-section" id="tantangan">
+
+    <div class="play-content">
+        <div>
+            <span>🎮 SAATNYA BERMAIN!</span>
+            <h2>Berani Tantang Dirimu?</h2>
+
+            <p>
+                Jawab pertanyaan matematika dan kumpulkan
+                bintang sebanyak-banyaknya!
+            </p>
+
+            <a href="#tantangan" class="main-btn" id="mixed-challenge">
+                Main Sekarang ⭐
+            </a>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- HALAMAN LATIHAN -->
+<section class="quiz-section" id="latihan" hidden>
+
+    <div class="quiz-container">
+        <button id="back-button">
+            ← Kembali ke materi
+        </button>
+
+        <div id="quiz-content"></div>
+    </div>
+
+</section>
+
+
+<!-- HASIL BELAJAR -->
+<section class="score-section" id="hasil" hidden>
+
+    <div class="score-container">
+        <h2>📊 Hasil Belajarmu!</h2>
+        <div id="score-content"></div>
+    </div>
+
+</section>
+
+
+<!-- NUMI PLAYGROUND -->
+<section id="playground" hidden>
+
+    <div class="playground-hero">
+
+        <span class="tag">🎮 WAKTUNYA BERMAIN!</span>
+
+        <h1>NUMI PLAYGROUND</h1>
+
+        <p>
+            Ayo bermain, belajar, dan kumpulkan
+            bintang bersama NUMI!
+        </p>
+
+        <div class="playground-character">
+            🌟 🧸 🌈
+        </div>
+
+        <div class="playground-mode">
+            <span id="playground-mode-label">
+                Mode: Free
+            </span>
+
+            <button id="change-mode">
+                Ganti Mode 🔄
+            </button>
+        </div>
+
+    </div>
+
+
+    <!-- KOLEKSI BINTANG -->
+    <div class="playground-stars">
+
+        <span>⭐ Koleksi Bintangmu</span>
+
+        <h2 id="total-stars">
+            0 Bintang
+        </h2>
+
+        <p>
+            Terus bermain untuk mengumpulkan bintang!
+        </p>
+
+    </div>
+
+
+    <!-- PILIH GAME -->
+    <div class="game-section">
+
+        <h2>Pilih Permainanmu! 🎯</h2>
+
+        <p>Ada banyak keseruan yang menunggumu.</p>
+
+        <div class="game-grid">
+
+            <button class="game-card" data-game="guess">
+                <span>🔎</span>
+                <h3>Berburu Angka</h3>
+                <p>
+                    Bantu NUMI menemukan angka yang tersembunyi!
+                </p>
+                <strong>Mulai Bermain →</strong>
+            </button>
+
+            <button class="game-card" data-game="truefalse">
+                <span>⚡</span>
+                <h3>Benar atau Salah</h3>
+                <p>
+                    Uji ketelitian dan kemampuanmu!
+                </p>
+                <strong>Mulai Bermain →</strong>
+            </button>
+
+            <button class="game-card" data-game="matching">
+                <span>🧩</span>
+                <h3>Pasangkan Hasil</h3>
+                <p>
+                    Cocokkan soal dengan jawabannya!
+                </p>
+                <strong>Mulai Bermain →</strong>
+            </button>
+
+            <button class="game-card" data-game="adventure">
+                <span>🏆</span>
+                <h3>Misi NUMI</h3>
+                <p>
+                    Selesaikan tantangan petualangan!
+                </p>
+                <strong>Mulai Bermain →</strong>
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <div class="playground-message">
+        <h2>🌈 Kamu Hebat!</h2>
+
+        <p>
+            Setiap permainan adalah kesempatan
+            untuk belajar hal baru.
+        </p>
+    </div>
+
+    <button id="back-home">
+        ← Kembali ke Beranda
+    </button>
+
+</section>
+
+
+<!-- HALAMAN PERMAINAN -->
+<section id="game-page" hidden>
+
+    <div class="game-page-header">
+
+        <button id="back-to-playground">
+            ← Kembali ke Playground
+        </button>
+
+        <h1 id="game-page-title">
+            Permainan NUMI
+        </h1>
+
+        <p id="game-page-description">
+            Ayo selesaikan tantangannya!
+        </p>
+
+    </div>
+
+    <div class="game-play-container" id="game-play-content">
+        <!-- Isi permainan dibuat melalui JavaScript -->
+    </div>
+
+</section>
+
+
+<!-- GAME BERBURU ANGKA -->
+<section id="hunt-page" hidden>
+
+    <div class="hunt-header">
+
+        <button id="back-hunt">
+            ← Kembali
+        </button>
+
+        <h1>🔎 Berburu Angka!</h1>
+
+        <p>
+            Bantu NUMI menemukan angka yang tersembunyi!
+        </p>
+
+    </div>
+
+    <div class="hunt-container">
+
+        <div class="hunt-mascot">🧸</div>
+
+        <p id="hunt-progress">
+            Misi 1 dari 5
+        </p>
+
+        <h2>Temukan angka...</h2>
+
+        <div class="target-number" id="target-number">
+            7
+        </div>
+
+        <p id="hunt-instruction">
+            Ayo cari angka yang diminta NUMI!
+        </p>
+
+        <div class="number-grid" id="number-grid"></div>
+
+        <p id="hunt-feedback"></p>
+
+        <h3 id="hunt-score">
+            ⭐ 0 Bintang
+        </h3>
+
+        <button id="hunt-next" hidden>
+            Misi Berikutnya →
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    <h2>🌈 NUMI!</h2>
+
+    <p>
+        Belajar Matematika, Jadi Lebih Ceria!
+    </p>
+
+    <small>
+        © 2026 NUMI Learning Adventure
+    </small>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
